@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Welcome to profile</h3>
+<div class="d-flex flex-column">
+    <h4>Change password:</h4>
+          <a class="btn btn-info m-2" href="{% url 'passchng1'%}">Without Previous Password</a>
+          <a class="btn btn-secondary m-2" href="{% url 'passchng2'%}">With Previous Password</a>
+</div>
+{% endblock content %}
